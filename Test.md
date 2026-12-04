@@ -1,1 +1,1 @@
-Robo nahana jelene a mangalice.
+This is a favourite joke!
